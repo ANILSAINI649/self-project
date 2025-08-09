@@ -1,0 +1,53 @@
+Project: LogiChain Planner (Self project)Timeline: Oct 2025 — Nov 2025Language: C++ (17)
+
+Project Summary
+
+Built LogiChain Planner, a smart supply-chain planning tool that:
+
+Schedules warehouse tasks and resolves dependencies using Topological Sort (with cycle detection).
+
+Computes optimized delivery routes and detects negative-cost cycles using Bellman–Ford.
+
+Computes global routing costs using Floyd–Warshall for quick trade-off queries.
+
+Problem Statement
+
+Given a supply-chain network of warehouses and transportation links, and a set of inter-dependent tasks that must be executed across warehouses:
+
+Task Scheduling — Produce a valid execution order for tasks or report cycles.
+
+Route Optimization — Find minimum cost routes from a source with possible negative costs.
+
+Global Routing — Precompute all-pairs minimum costs.
+
+Input:
+
+N warehouses (nodes 0..N-1)
+
+Task dependency graph
+
+Transportation graph with edge weights
+
+Output:
+
+Topological order or cycle detection message
+
+Bellman–Ford distances and negative cycle flag
+
+Floyd–Warshall all-pairs cost matrix
+
+Algorithms Used
+
+Topological Sort: Kahn's algorithm
+
+Bellman–Ford: Single-source shortest paths with negative cycle detection
+
+Floyd–Warshall: All-pairs shortest paths
+
+Complexity
+
+Topological Sort: O(V+E)
+
+Bellman–Ford: O(VE)
+
+Floyd–Warshall: O(N³)
